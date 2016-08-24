@@ -18,5 +18,6 @@
 > * queue(Process, Fun)
 >
 > > Options :: [Option, ...]
+> >
 > > Option :: {pool_size, Size} | {priority, Priority} | {hibernate, Timeout}
 
