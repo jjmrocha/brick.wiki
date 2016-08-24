@@ -6,13 +6,16 @@
 * Singleton Server
 * Async Queue
 * Job Queue [
-start(Size, Priority)
-start(Name, Size, Priority)
-start_link(Size, Priority)
-start_link(Name, Size, Priority)
+start(Options)
+start(Name, Options)
+start_link(Options)
+start_link(Name, Options)
 stop(Process)
 flush(Process)
 queue_size(Process)
 running_count(Process)
 queue(Process, Fun)
+
+Options :: [Option, ...]
+Option :: {pool_size, Size} | {priority, Priority} | {hibernate, Timeout}
 ]
